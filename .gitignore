@@ -1,0 +1,12 @@
+# Binaries
+msm
+*.exe
+*.test
+*.out
+
+# Build outputs
+/build/
+/dist/
+
+# Editor/OS
+.DS_Store
